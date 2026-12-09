@@ -1,0 +1,37 @@
+oop : object oriented programming structure
+
+oop mainly powerfull concept of programming language
+
+1) class
+2) object
+3) inheritance
+4) encapsulation
+5) polymorphism
+6) abstraction
+7) aggregation
+
+------------------------------------------
+
+1) class :- class is a user define data type 
+
+    class which is contain similar or dis-similar data elements and member function
+
+    E.g :-  whatsapp group     : class
+            member :             member variable
+            call,vc,send :       behaviour or function or method
+            admin :              object
+
+syntax :
+
+class <class name>:
+    data member
+    member function
+
+2) object :- object is an instance of class 
+            using of obj we can access properties of class
+
+    syntax :
+
+    classname obj
+
+3) inheritance :- 

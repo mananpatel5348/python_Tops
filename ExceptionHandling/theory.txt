@@ -1,0 +1,14 @@
+Whenver we write any code but due to some certain situation code executation inturrupt
+
+and terminate the executation of flow it's called exeception.
+
+to handle this kind of situation it's called exeception handling
+
+in python using of try and except block we can handle exeception
+
+syntax :
+
+try:
+    error block
+except:
+    exeception handling block
