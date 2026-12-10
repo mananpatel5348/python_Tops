@@ -27,11 +27,43 @@ class <class name>:
     data member
     member function
 
+-------------------------------------------------------------------------------------------
+
 2) object :- object is an instance of class 
             using of obj we can access properties of class
 
     syntax :
 
     classname obj
+-------------------------------------------------------------------------------------------
 
-3) inheritance :- 
+function vs Methods :
+
+function :- function is a block of code that code are used to again and again.
+
+    function which is represented by def keyword.
+
+    function are independent.
+
+    function declare outside the class.
+
+Methods :-  same like a function which is contain code and represent by def keyword.
+
+    methods are dependent on class.
+
+    methods define inside the class.
+
+--------------------------------------------------------------------------------------------
+__init__.py vs __init__() :-
+
+__init__.py : it is a blank file which is used to genrate a package.
+
+__init__() :- method
+    this is similar like constructor
+    this method always invoke automatically whenever we create obj of class.
+
+    __init__ is a special member function 
+    which is always invoke whenever we create object.
+
+--------------------------------------------------------------------------------------------
+
