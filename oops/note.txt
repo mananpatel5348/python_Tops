@@ -67,3 +67,74 @@ __init__() :- method
 
 --------------------------------------------------------------------------------------------
 
+3) inheritance :-
+    one class derived properties of another class it's called inheritance.
+    -> using of inheritance we can reduce our code.
+    -> inheritance provides us reusability.
+    -> we can save our devlopment time
+
+    there are mainly 5 types of inheritance:
+
+    1 ) single level inheritance :-
+
+            parants
+                |
+            children
+
+                A (base) (parents) (super)
+                |
+                B (derived) (child) (sub)
+
+    2 ) Multi-level inheritance :-
+
+                class A (base class)
+                 |
+                 |
+                class B (intermediate)
+                 |
+                 |
+                class C (derived class)
+        
+    3 ) Multiple inheritance :-
+
+        there are 2 parent class and 1 child class
+
+            parent 1                             parent 2
+               |                                    |
+               --------------------------------------
+                                |
+                              child
+
+            in real world this concept does not working thats why java programming
+            does not support multiple inheritance.
+    
+    4 ) heirarchical inheritance :-
+
+            one parent can have multiple child
+
+                        A 
+                        |
+                        |
+                -------------------
+                |                 |
+                B                 C        
+
+    5 ) hybrid inheritance :-
+
+        combinarion of multiple nad heirarchical inheritance
+
+                        A 
+                        |
+                --------------------
+                |                  |
+                B                  C
+                |
+                D
+----------------------------------------------------------------------------
+4 ) encapsulation :-
+
+    encapsulation is a powerfull concept of oop concept - encapsulation bind date member 
+    and member function in single entry.
+
+    encapsulation prevent sensitive information from outside the class.
+    
