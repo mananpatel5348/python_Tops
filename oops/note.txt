@@ -137,4 +137,26 @@ __init__() :- method
     and member function in single entry.
 
     encapsulation prevent sensitive information from outside the class.
-    
+
+-----------------------------------------------------------------------------------------
+
+5 ) polymorphism :-
+
+    poly means many and morphism means from
+    polymorphism word derived from greek word
+    one named has diffrent diffrent forms its called polymorphism
+
+    there are two types of polymorphism :-
+
+        1) method overloading 
+        2) method overriding
+
+        1 ) method overloading :-
+
+            when one class can have same name method with diffrent diffrent arguments
+            it's called method overloading.
+
+        2 ) method overriding :-
+
+            when parent and child both have same name method it's called method overriding
+            
