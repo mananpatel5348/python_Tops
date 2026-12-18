@@ -159,4 +159,31 @@ __init__() :- method
         2 ) method overriding :-
 
             when parent and child both have same name method it's called method overriding
-            
+
+--------------------------------------------------------------------------------------------
+
+6 ) abstraction :-
+
+        abstraction is a most powerfull concept
+
+        abstraction which is represent only few information not allocated background
+        information
+
+        abstraction this is a concept which only achive by abstract class 
+        and abstract method
+
+        abstract class :- A class which is contain abstract method 
+
+        abstract method :- merhod without body defination means function name 
+        only declare without function defination 
+
+----------------------------------------------------------------------------------------
+
+7 ) aggregation :-
+
+        aggregation which is provide HAS - A relationship
+
+        inheritance provide us IS - A relationship
+
+    aggregation means one or more class contain refrence of another class.
+     
